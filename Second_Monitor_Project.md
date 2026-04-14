@@ -24,10 +24,9 @@ the user's workstation rather than the monitor itself.
 
 ## 🎯 Objectives
 
--   Verify the scope of the issue\
--   Remotely inspect the workstation\
--   Identify whether the problem was hardware, driver, or operating
-    system related\
+-   Verify the scope of the issue
+-   Remotely inspect the workstation
+-   Identify whether the problem was hardware, driver, or operating system related
 -   Restore second monitor functionality with minimal downtime
 
 ------------------------------------------------------------------------
@@ -36,18 +35,18 @@ the user's workstation rather than the monitor itself.
 
 ### 1. User Communication
 
--   Contacted the user to confirm the reported issue\
--   Obtained permission to access the workstation remotely\
+-   Contacted the user to confirm the reported issue
+-   Obtained permission to access the workstation remotely
 -   Confirmed business impact due to reduced workspace
 
 ------------------------------------------------------------------------
 
 ### 2. Remote Observation
 
--   Connected to the user's workstation remotely\
+-   Connected to the user's workstation remotely
 -   Observed abnormal display behavior:
-    -   Foggy screen\
-    -   Flickering\
+    -   Foggy screen
+    -   Flickering
     -   Flashing colors
 
 Indicated a graphics-related issue.
@@ -56,44 +55,44 @@ Indicated a graphics-related issue.
 
 ### 3. System Review
 
--   Verified monitor not detected\
--   Checked Windows Update\
+-   Verified monitor not detected
+-   Checked Windows Update
 -   Found pending updates
 
 ------------------------------------------------------------------------
 
 ### 4. Resolution
 
--   Installed all updates\
--   Restarted workstation\
+-   Installed all updates
+-   Restarted workstation
 -   Rechecked display
 
 ------------------------------------------------------------------------
 
 ## ✅ Results
 
--   Monitor detected after restart\
--   Display issues resolved\
+-   Monitor detected after restart
+-   Display issues resolved
 -   User confirmed functionality
 
 ------------------------------------------------------------------------
 
 ## 🛠️ Skills Demonstrated
 
--   Remote Support\
--   Display Troubleshooting\
--   Windows Updates\
--   Root Cause Analysis\
+-   Remote Support
+-   Display Troubleshooting
+-   Windows Updates
+-   Root Cause Analysis
 -   User Communication
 
 ------------------------------------------------------------------------
 
 ## 💡 Key Takeaways
 
--   Not all monitor issues are hardware\
--   Display issues can indicate driver problems\
--   Updates can resolve hardware detection issues\
--   Always verify resolution with user
+-   Not all monitor issues are hardware
+-   Display issues can indicate driver problems
+-   Updates can resolve hardware detection issues
+-   Always verify resolution with the user
 
 ------------------------------------------------------------------------
 
